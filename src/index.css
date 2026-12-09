@@ -1,8 +1,31 @@
-/* Общие стили приложения. */
-* { box-sizing: border-box; }
-body { margin: 0; min-width: 320px; }
-#root { min-height: 100vh; display: flex; flex-direction: column; }
-img { display: block; max-width: 100%; }
-:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+/* Общие стили приложения */
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+/* Растягиваем приложение на всю высоту окна */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Видимый фокус при навигации с клавиатуры */
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
